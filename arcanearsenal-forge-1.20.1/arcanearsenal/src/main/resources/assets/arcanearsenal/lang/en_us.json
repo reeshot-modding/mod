@@ -1,0 +1,21 @@
+{
+  "itemGroup.arcanearsenal": "Arcane Arsenal",
+  "item.arcanearsenal.stormcaller": "Stormcaller",
+  "tooltip.arcanearsenal.stormcaller.passive": "On hit: launches wet targets",
+  "tooltip.arcanearsenal.stormcaller.active": "Right-click: lightning where you look (8s)",
+  "item.arcanearsenal.frostfang": "Frostfang",
+  "tooltip.arcanearsenal.frostfang.passive": "On hit: slows and freezes",
+  "tooltip.arcanearsenal.frostfang.active": "Right-click: frost nova (10s)",
+  "item.arcanearsenal.inferno_cleaver": "Inferno Cleaver",
+  "tooltip.arcanearsenal.inferno_cleaver.passive": "On hit: sets targets on fire",
+  "tooltip.arcanearsenal.inferno_cleaver.active": "Right-click: ring of fire (8s)",
+  "item.arcanearsenal.soul_reaper": "Soul Reaper",
+  "tooltip.arcanearsenal.soul_reaper.passive": "On hit: heals you",
+  "tooltip.arcanearsenal.soul_reaper.active": "Right-click: drain nearby souls (15s)",
+  "item.arcanearsenal.earthshaker": "Earthshaker",
+  "tooltip.arcanearsenal.earthshaker.passive": "On hit: heavy knockback",
+  "tooltip.arcanearsenal.earthshaker.active": "Right-click on the ground: shockwave (10s)",
+  "item.arcanearsenal.riftblade": "Riftblade",
+  "tooltip.arcanearsenal.riftblade.passive": "Fast and light",
+  "tooltip.arcanearsenal.riftblade.active": "Right-click: blink forward (3s)"
+}

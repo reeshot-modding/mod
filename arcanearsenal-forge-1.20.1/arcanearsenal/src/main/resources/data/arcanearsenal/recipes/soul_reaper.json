@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " K ",
+    "SWS",
+    " S "
+  ],
+  "key": {
+    "K": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "S": {
+      "item": "minecraft:soul_sand"
+    },
+    "W": {
+      "item": "minecraft:netherite_sword"
+    }
+  },
+  "result": {
+    "item": "arcanearsenal:soul_reaper"
+  }
+}
